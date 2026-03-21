@@ -6,8 +6,10 @@
   <img src="https://komarev.com/ghpvc/?username=MIhirDas10&label=Profile%20views&color=0e75b6&style=flat" alt="MIhirDas10" />
 </p>
 
-- 📫 How to reach me: **dasmihir2911@gmail.com**
-
+# 📫 How to reach me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/mihir-das-6b6897199)
+[![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:your-email@example.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1f8acb?style=flat&logo=codeforces)](https://codeforces.com/profile/MihirDas)
 ---
 
 
