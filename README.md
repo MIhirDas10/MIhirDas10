@@ -1,34 +1,60 @@
-<h1 align="center">Hi 👋, I'm Mihir Das</h1>
-<h3 align="center">Student | Programmer | Hard Worker</h3>
-<h5 align="center"> Trying to be my best version everyday </h5>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/hero-light.svg" />
+    <img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/hero-dark.svg" width="100%" alt="Mihir Das. Student, Programmer, Hard Worker. Trying to be my best version, every day." />
+  </picture>
+</div>
 
-<p align="justified">
-  <img src="https://komarev.com/ghpvc/?username=MIhirDas10&label=Profile%20views&color=0e75b6&style=flat" alt="MIhirDas10" />
-</p>
+<br />
 
-# 📫 How to reach me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/mihir-das-6b6897199)
-[![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:your-email@example.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1f8acb?style=flat&logo=codeforces)](https://codeforces.com/profile/MihirDas)
----
-
-
-<h3 align="left">Languages and Tools:</h3>
 <p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="50" height="50"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" height="50"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="50" height="50"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" width="50" height="50"/></a>
-  <a href="https://www.blender.org/" target="_blank"><img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="Blender" width="50" height="50"/></a>
-  <a href="https://www.adobe.com/products/illustrator.html" target="_blank"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Illustrator" width="50" height="50"/></a>
-  <a href="https://www.photoshop.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="50" height="50"/></a>
+  <a href="https://linkedin.com/in/mihir-das-6b6897199"><img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:your-email@example.com"><img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/btn-email.svg" height="46" alt="Email" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/MihirDas"><img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/btn-codeforces.svg" height="46" alt="Codeforces" /></a>
 </p>
 
----
+<br />
 
-<h3 align="left">Top Languages:</h3>
-<p align="justified">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&theme=default" alt="MIhirDas10" />
+<img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/section-about.svg" width="100%" alt="01. About" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/about-light.svg" />
+  <img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/about-dark.svg" width="100%" alt="Trying to be my best version, every day. Student, Programmer, Creator." />
+</picture>
+
+<br /><br />
+
+<img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/section-toolkit.svg" width="100%" alt="02. Toolkit" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,php,css&theme=dark" height="50" alt="C, C++, Python, JavaScript, PHP, CSS" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=blender,ai,ps&theme=dark" height="50" alt="Blender, Illustrator, Photoshop" />
+</p>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/section-activity.svg" width="100%" alt="03. Activity" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MIhirDas10&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=16&bg_color=0e0809&title_color=ff7a45&text_color=d9d1d3&icon_color=7c7ff5&ring_color=ff6a3d&border_color=2a1c1c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MIhirDas10&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=16&bg_color=f8f7fa&title_color=e0552b&text_color=3b3650&icon_color=4f53e0&ring_color=e0552b&border_color=e4e0ea" />
+    <img src="https://github-readme-stats.vercel.app/api?username=MIhirDas10&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=16&bg_color=0e0809&title_color=ff7a45&text_color=d9d1d3&icon_color=7c7ff5&ring_color=ff6a3d&border_color=2a1c1c" height="170" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=8&hide=jupyter%20notebook&border_radius=16&bg_color=0e0809&title_color=ff7a45&text_color=d9d1d3&border_color=2a1c1c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=8&hide=jupyter%20notebook&border_radius=16&bg_color=f8f7fa&title_color=e0552b&text_color=3b3650&border_color=e4e0ea" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=8&hide=jupyter%20notebook&border_radius=16&bg_color=0e0809&title_color=ff7a45&text_color=d9d1d3&border_color=2a1c1c" height="170" alt="Top languages" />
+  </picture>
+</p>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/footer.svg" width="100%" alt="Mihir Das, one commit at a time." />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MIhirDas10&label=PROFILE%20VIEWS&color=ff6a3d&style=flat-square" alt="Profile views" />
 </p>
