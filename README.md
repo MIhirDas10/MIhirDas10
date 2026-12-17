@@ -18,6 +18,10 @@
 <br />
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/MIhirDas10/MIhirDas10/main/assets/skills.svg" width="100%" alt="Skills. Languages: C, C++, Python, JavaScript, PHP, CSS. Tools: Blender, Illustrator, Photoshop." />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=6&hide=jupyter%20notebook&custom_title=Languages&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9198a1" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=6&hide=jupyter%20notebook&custom_title=Languages&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=59636e" />
