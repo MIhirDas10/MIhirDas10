@@ -18,8 +18,8 @@ Student and programmer. Competitive programming in C++, web with PHP and JavaScr
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MIhirDas10&show_icons=true&hide=issues&hide_rank=true&custom_title=GitHub%20Stats&card_width=420&border_radius=10&border_color=ff6a1a&bg_color=111111&title_color=ff6a1a&text_color=e6e3de&icon_color=ff6a1a" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=6&card_width=420&hide=jupyter%20notebook&custom_title=Languages&border_radius=10&border_color=ff6a1a&bg_color=111111&title_color=ff6a1a&text_color=e6e3de" alt="Most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MIhirDas10&show_icons=true&hide=issues&hide_rank=true&custom_title=GitHub%20Stats&card_width=420&border_radius=10&border_color=ffffff&bg_color=111111&title_color=ff6a1a&text_color=e6e3de&icon_color=ff6a1a&line_height=24" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIhirDas10&layout=compact&langs_count=6&card_width=420&hide=jupyter%20notebook&custom_title=Languages&border_radius=10&border_color=ffffff&bg_color=111111&title_color=ff6a1a&text_color=e6e3de" alt="Most used languages" />
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=MIhirDas10&label=PROFILE%20VIEWS&color=ff6a1a&style=for-the-badge" alt="Profile views" />
