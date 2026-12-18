@@ -121,7 +121,7 @@ def main():
     stars, forks = stars_forks()
     W, H = 1200, 150
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{total} contributions in the last year, {stars} stars, {forks} forks">
-<rect x="3" y="3" width="{W - 6}" height="{H - 6}" rx="14" fill="{BG}" stroke="{ORANGE}" stroke-width="1.5"/>
+<rect x="3" y="3" width="{W - 6}" height="{H - 6}" rx="14" fill="{BG}" stroke="#ffffff" stroke-width="1.5"/>
 {stat(44, icon_grid(44, 40), total, "CONTRIBUTIONS / PAST YEAR", ORANGE)}
 <line x1="330" y1="34" x2="330" y2="116" stroke="#2a2a2a" stroke-width="1.5"/>
 {stat(362, icon_star(362, 40), stars, "STARS", TEXT)}
