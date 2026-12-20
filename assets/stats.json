@@ -6,7 +6,6 @@
  "contributions": 716,
  "weeks": [
   0,
-  0,
   4,
   13,
   5,
@@ -57,7 +56,8 @@
   7,
   24,
   53,
-  15
+  15,
+  0
  ],
  "languages": {
   "JavaScript": 1650637,
@@ -75,6 +75,6 @@
   "Hack": 13372,
   "Dockerfile": 1774
  },
- "streak": 1,
+ "streak": 0,
  "longest_streak": 16
 }
